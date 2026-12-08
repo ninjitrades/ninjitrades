@@ -1,6 +1,6 @@
 # Ninji
 
-**Futures trader who builds. I run ~20 Grok Bot assistants as one team, with trading research desks and a K-pop content studio. NYC → Seoul. Higher lows only.**
+**Futures trader who reads the whole market: stocks, options, crypto, KOSPI. I build AI desks for trading, content & K-pop. NYC → Seoul. Higher lows only.**
 
 ## What the team is
 
