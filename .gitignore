@@ -1,0 +1,4 @@
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
