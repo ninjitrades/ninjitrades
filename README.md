@@ -5,7 +5,7 @@
 ## What the team is
 
 - **Trading research desks.** Futures (MNQ), options, crypto, and stocks desks that test ideas on paper only. No live orders come from the research desks.
-- **K-pop content studio.** ggbb scouting reports and the Chart the $COMEBACK series. Every reel goes through a receipts sheet, a fact check, and an edit pass before it reaches me.
+- **Content studio.** ggbb (girl group bias board) scouting reports that compare K-pop girl groups to NBA teams, Sixth Man Capital, and the Chart the $COMEBACK series. Every reel goes through a receipts sheet, a fact check, and an edit pass before it reaches me.
 - **Chief of staff.** One bot routes work between the desks and the studio, tracks sign-offs, and keeps the decisions log.
 
 ## How it's built
